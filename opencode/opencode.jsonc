@@ -1,0 +1,27 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "theme": "opencode",
+  "provider": {
+    "amazon-bedrock": {
+      "models": {
+        "anthropic.claude-sonnet-4-5-20250929-v1:0": {
+          "options": {
+            "reasoningConfig": { "type": "enabled", "budgetTokens": 16000 }
+          }
+        }
+      }
+    }
+  },
+  // "model": "arn:aws:bedrock:eu-west-1:523797688456:inference-profile/eu.anthropic.claude-sonnet-4-5-20250929-v1:0",
+  "autoupdate": true,
+  "mcp": {
+    "shadcn": {
+      "command": ["npx", "shadcn@latest", "mcp"],
+      "type": "local",
+      "enabled": true
+    }
+  },
+  "tools": {
+    "webfetch": true
+  }
+}
